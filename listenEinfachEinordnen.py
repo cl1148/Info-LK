@@ -83,8 +83,20 @@ class Listen:
         Erg.: das uebergebene Element ist in der Liste nicht mehr vorhanden
               sonst ist nichts veraendert
         """
-        pass
-    
+        akt1 = self.liste
+        akt2 = akt1.next
+        if self.liste == None:
+            return
+        elif akt1.inhalt == el: 
+            return akt2
+        else:
+            while akt2 =! None:
+                if akt2.inhalt == el:
+                    akt1.next = akt2.next
+                else:
+                    akt1 = akt2
+                    akt2 = akt2.next
+                    
     def zeigen(self):
         if self.istLeer():print('[]')
         else:
